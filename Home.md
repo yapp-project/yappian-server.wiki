@@ -15,7 +15,7 @@
 - 기능별 Branch(`feature/*`)에서 작업을 진행한다.
 - 해당 Branch에서 작업이 완료되면 `build.gradle`의 `version`을 변경한다.
 - 이후 `develop` Branch로 병합한다.
-- `develop` Branch 검토후 `master` Branch로 병합한다.
+- `develop` Branch 검토 후 `master` Branch로 병합한다.
 - `master` Branch에서 구현된 기능은 항상 동작하여야한다. 
 
 ## VERSION
