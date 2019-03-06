@@ -26,7 +26,7 @@
 
 ## DEPLOY
 - `master` Branch로 `push/merge`시 서버로 자동 배포된다.
-- `/test` API로 서버 실행여부를 확인할 수 있다. 
+- `/api/test` API로 서버 실행여부를 확인할 수 있다. 
 
 ## HOW TO RUN
 - 프로젝트 최상위 폴더에서 진행한다.
