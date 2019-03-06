@@ -24,6 +24,7 @@
 - 프로젝트 최상위 폴더에서 진행한다.
 ```bash
 #!/usr/bin/env bash
+git checkout master
 git pull origin master
 ./gradlew test # test 진행
 ./gradlew build clean # 프로젝트 실행 
