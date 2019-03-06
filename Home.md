@@ -19,7 +19,7 @@
 - `master` Branch에 구현한 기능은 항상 동작하여야한다. 
 
 ## VERSION
-- `major.minor.build`
+> major.minor.build
 - 코드가 변경되는 경우 기본적으로 `build` 버전을 변경한다.
 - 기능별 작업이 완료된 경우 `minor` 버전을 변경한다.
 - 최종적으로 개발이 완료된 후 `major` 버전을 변경한다. 
