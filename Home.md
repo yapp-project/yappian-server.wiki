@@ -11,16 +11,23 @@
 - ISSUE TRACKER : ZENHUB
 - COMMUNICATION : SLACK
 
+## BRANCH
+- master : 최종적으로 배포할 내용을 `merge/push`한다.
+- release : 기능 개발이 완료된 코드를 `merge`한다.  
+- develop : 개발에 필요한 공통 코드를 작성한다.
+- feature/* : 새로운 기능을 개발할 때 새로운 브런치를 생성해 작업한다.
+
 ## PROCESS 
+- `develop` Branch에서 기능에 해당하는 Branch를 생성한다(`feature/*`).
 - 기능별 Branch(`feature/*`)에서 작업을 진행한다.
-- 해당 Branch에서 작업이 완료되면 `build.gradle`의 `version`을 변경한다.
-- 이후 `develop` Branch로 병합한다.
-- `develop` Branch 검토 후 `master` Branch로 병합한다.
+- 해당 Branch에서 작업이 완료되면 `build.gradle`의 `minor version`을 변경한다.
+- 이후 `release` Branch로 병합한다.
+- `release` Branch 검토 후 `master` Branch로 병합한다.
 - `master` Branch에 구현한 기능은 항상 동작하여야한다. 
 
 ## VERSION
 > major.minor.build
-- 코드가 변경되는 경우 기본적으로 `build` 버전을 변경한다.
+- FE 빌드 파일을 적용해 배포하는 경우 `build` 버전을 변경한다. 
 - 기능별 작업이 완료된 경우 `minor` 버전을 변경한다.
 - 최종적으로 개발이 완료된 후 `major` 버전을 변경한다. 
 
