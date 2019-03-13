@@ -43,10 +43,12 @@
 - 프로젝트 최상위 폴더에서 진행한다.
 ```bash
 #!/usr/bin/env bash
-git checkout master
-git pull origin master
+git checkout deploy
+git pull origin deploy
 ./gradlew test # test 진행
-./gradlew build clean # 프로젝트 실행 
+./gradlew build clean # build 진행
+cd build/libs
+nohup java -jar $JAR_NAME & # 프로젝트 실행 
 ```
 
 ## MEMBER
