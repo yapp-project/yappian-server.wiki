@@ -12,10 +12,18 @@
 - COMMUNICATION : SLACK
 
 ## BRANCH
-- master : 최종적으로 배포할 내용을 `merge/push`한다.
-- release : 기능 개발이 완료된 코드를 `merge`한다.  
+- deploy : 최종적으로 배포할 내용을 `master` Branch에서 `merge/push`한다. 
+    - 배포용 `commit`이 카운트 되는 것을 방지하기 위해 `master`와 분리한다.
+- master : `release` Branch 검토 후 `merge`한다.
+- release : 모듈별 기능 개발이 완료된 코드를 `merge`한다.  
 - develop : 개발에 필요한 공통 코드를 작성한다.
 - feature/* : 새로운 기능을 개발할 때 새로운 브런치를 생성해 작업한다.
+
+## VERSION
+> major.minor.build
+- FE 빌드 파일을 적용해 배포하는 경우 `build` 버전을 변경한다. 
+- 기능별 작업이 완료된 경우 `minor` 버전을 변경한다.
+- 최종적으로 개발이 완료된 후 `major` 버전을 변경한다. 
 
 ## PROCESS 
 - `develop` Branch에서 기능에 해당하는 Branch를 생성한다(`feature/*`).
@@ -25,15 +33,11 @@
 - `release` Branch 검토 후 `master` Branch로 병합한다.
 - `master` Branch에 구현한 기능은 항상 동작하여야한다. 
 
-## VERSION
-> major.minor.build
-- FE 빌드 파일을 적용해 배포하는 경우 `build` 버전을 변경한다. 
-- 기능별 작업이 완료된 경우 `minor` 버전을 변경한다.
-- 최종적으로 개발이 완료된 후 `major` 버전을 변경한다. 
-
 ## DEPLOY
-- `master` Branch로 `push/merge`시 서버로 자동 배포된다.
-- `/api/test` API로 서버 실행여부를 확인할 수 있다. 
+- `master` Branch에서 `deploy` Branch로 `merge`한다.
+- 또는 `FE build`과 `build.gradle` 파일을 변경한 뒤 `push`한다.
+- `deploy` Branch로 `push/merge`시 서버로 자동 배포된다.
+- `/test` API로 서버 실행여부를 확인할 수 있다. 
 
 ## HOW TO RUN
 - 프로젝트 최상위 폴더에서 진행한다.
