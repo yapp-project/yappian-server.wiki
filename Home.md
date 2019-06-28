@@ -38,9 +38,9 @@
 
 ## DEPLOY
 - `master` Branch에서 `deploy` Branch로 `merge`한다.
-- 또는 `FE build`과 `build.gradle` 파일을 변경한 뒤 `push`한다.
+- 또는 `FE build File`과 `build.gradle` 파일을 변경한 뒤 `push`한다.
 - `deploy` Branch로 `push/merge`시 서버로 자동 배포된다.
-- Health Check API로 서버 실행여부를 확인할 수 있다. 
+- `Health Check API`로 서버 실행여부를 확인할 수 있다. 
 
 ## HOW TO RUN
 - 프로젝트 최상위 폴더에서 진행한다.
